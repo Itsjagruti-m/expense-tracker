@@ -19,8 +19,3 @@ A comprehensive Python-based expense tracking application with advanced analytic
 ### Prerequisites
 - Python 3.8 or higher
 - pip package manager
-
-### Setup Steps
-
-1. **Clone or download the project**
-```bash
